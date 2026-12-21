@@ -10,11 +10,11 @@
   },
   "routes": [
     {
-      "pattern": "wiki.xraynetwork.io/mini-apps/governance",
+      "pattern": "wiki.xraynetwork.io/mini-apps/xray-governance",
       "zone_name": "xraynetwork.io"
     },
     {
-      "pattern": "wiki.xraynetwork.io/mini-apps/governance/*",
+      "pattern": "wiki.xraynetwork.io/mini-apps/xray-governance/*",
       "zone_name": "xraynetwork.io"
     }
   ]
